@@ -1,0 +1,30 @@
+{
+ "PPO_randomized": {
+  "passes_mean": 24.4,
+  "passes_std": 4.656178690729126,
+  "falls": 0,
+  "episodes": 50,
+  "sec_per_pass": 0.44
+ },
+ "PPO_nominal": {
+  "passes_mean": 25.7,
+  "passes_std": 8.1344944526381,
+  "falls": 0,
+  "episodes": 50,
+  "sec_per_pass": 0.42
+ },
+ "PD_randomized": {
+  "passes_mean": 16.76,
+  "passes_std": 7.946219226776972,
+  "falls": 14,
+  "episodes": 50,
+  "sec_per_pass": 0.5
+ },
+ "PD_nominal": {
+  "passes_mean": 16.34,
+  "passes_std": 7.1291233682690605,
+  "falls": 10,
+  "episodes": 50,
+  "sec_per_pass": 0.58
+ }
+}
