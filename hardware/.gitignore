@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
+runs_real/
+config.json.bak

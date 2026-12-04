@@ -12,9 +12,17 @@ import mujoco
 # ---- geometry from patrick_cad/patrick.py (mm) ----
 CAD = dict(L_ROD=101.0, H_HORN=15.0, R_ATT=45.0, Z_SHAFT=25.0, PLATE_OFF=29.5,
            PLATE_T=6.35, PLATE=250.0)
-CAD["Z_PIV"] = CAD["Z_SHAFT"] + CAD["L_ROD"]
-CAD["X_SHAFT"] = CAD["R_ATT"] - CAD["H_HORN"]
-m_ = {k: v / 1000.0 for k, v in CAD.items()}
+
+
+def derive(cad=None):
+    """CAD dict (mm, with optional overrides) -> derived geometry in metres."""
+    c = dict(CAD, **(cad or {}))
+    c["Z_PIV"] = c["Z_SHAFT"] + c["L_ROD"]
+    c["X_SHAFT"] = c["R_ATT"] - c["H_HORN"]
+    return {k: v / 1000.0 for k, v in c.items()}
+
+
+m_ = derive()
 
 # ---- physical parameters (SI) ----
 PHYS = dict(
@@ -30,8 +38,12 @@ PHYS = dict(
 PLATE_TOP = m_["PLATE_OFF"] + m_["PLATE_T"]   # above pivot
 
 
-def build_xml(dt=0.0005, phys=PHYS, bouncy=True):
-    p, g = phys, m_
+CAM_ABOVE_PLATE = 0.250          # lens height above level plate top (CAD CAM_ABOVE_PLATE)
+CAM_FOVY = 67.0                  # Camera Module 3 Wide, vertical FOV in 16:9 modes (deg)
+
+
+def build_xml(dt=0.0005, phys=PHYS, bouncy=True, border=0.004, ball_rgba="1 .45 .05 1", cad=None):
+    p, g = phys, derive(cad)
     zp, Rt, H, L = g["Z_PIV"], g["R_ATT"], g["H_HORN"], g["L_ROD"]
     xs, zs = g["X_SHAFT"], g["Z_SHAFT"]
     hp, ht = g["PLATE"] / 2, g["PLATE_T"] / 2
@@ -42,7 +54,7 @@ def build_xml(dt=0.0005, phys=PHYS, bouncy=True):
 <mujoco model="patrick">
   <compiler angle="radian" autolimits="true"/>
   <option timestep="{dt}" integrator="implicitfast" cone="elliptic" impratio="10"/>
-  <visual><global offwidth="960" offheight="720"/><quality shadowsize="2048"/></visual>
+  <visual><global offwidth="1280" offheight="960"/><quality shadowsize="2048"/></visual>
   <asset>
     <texture name="grid" type="2d" builtin="checker" rgb1=".92 .92 .92" rgb2=".85 .85 .85" width="256" height="256"/>
     <material name="grid" texture="grid" texrepeat="8 8"/>
@@ -75,7 +87,8 @@ def build_xml(dt=0.0005, phys=PHYS, bouncy=True):
         <geom type="box" size=".004 .007 .018" pos="0.008 {Rt} 0.012" mass="0.003" material="pla"/>
         <site name="attX" pos="{Rt} 0 0" size=".003"/>
         <site name="attY" pos="0 {Rt} 0" size=".003"/>
-        <site name="plate_center" pos="0 0 {PLATE_TOP}" size=".002"/>
+        <site name="plate_center" pos="0 0 {PLATE_TOP}" size=".002" rgba="0 0 0 0"/>
+        {border_geoms(hp, PLATE_TOP, border)}
       </body>
     </body>
 
@@ -99,8 +112,9 @@ def build_xml(dt=0.0005, phys=PHYS, bouncy=True):
     <body name="ball" pos="0 0 {zp + PLATE_TOP + p['ball_r']}">
       <freejoint name="ball"/>
       <inertial pos="0 0 0" mass="{p['ball_m']}" diaginertia="{I_ball} {I_ball} {I_ball}"/>
-      <geom name="ball" type="sphere" size="{p['ball_r']}" rgba="1 .45 .05 1" contype="2" conaffinity="0"/>
+      <geom name="ball" type="sphere" size="{p['ball_r']}" rgba="{ball_rgba}" contype="2" conaffinity="0"/>
     </body>
+    <camera name="overhead" pos="0 0 {zp + PLATE_TOP + CAM_ABOVE_PLATE}" xyaxes="1 0 0 0 1 0" fovy="{CAM_FOVY}"/>
   </worldbody>
 
   <contact>
@@ -128,12 +142,25 @@ def build_xml(dt=0.0005, phys=PHYS, bouncy=True):
 """
 
 
+def border_geoms(hp, ztop, w):
+    """Dark engraved border on the plate top (visual only, massless)."""
+    if w <= 0:
+        return ""
+    z = ztop + 0.0001; c = 'rgba=".13 .09 .06 1" mass="0"'
+    return "\n".join([
+        f'<geom type="box" size="{hp} {w/2} 0.0001" pos="0 {hp - w/2} {z}" {c}/>',
+        f'<geom type="box" size="{hp} {w/2} 0.0001" pos="0 {-hp + w/2} {z}" {c}/>',
+        f'<geom type="box" size="{w/2} {hp} 0.0001" pos="{hp - w/2} 0 {z}" {c}/>',
+        f'<geom type="box" size="{w/2} {hp} 0.0001" pos="{-hp + w/2} 0 {z}" {c}/>'])
+
+
 class Patrick:
     """Thin wrapper: model + servo slew limiting + helpers."""
 
-    def __init__(self, dt=0.0005, phys=None, bouncy=True):
+    def __init__(self, dt=0.0005, phys=None, bouncy=True, **xml_kw):
         self.phys = dict(PHYS, **(phys or {}))
-        self.model = mujoco.MjModel.from_xml_string(build_xml(dt, self.phys, bouncy))
+        self.g = derive(xml_kw.get("cad"))
+        self.model = mujoco.MjModel.from_xml_string(build_xml(dt, self.phys, bouncy, **xml_kw))
         self.data = mujoco.MjData(self.model)
         m = self.model
         self.jx = m.joint("tilt_x").qposadr[0]; self.jy = m.joint("tilt_y").qposadr[0]
@@ -147,7 +174,7 @@ class Patrick:
         mujoco.mj_resetData(self.model, self.data)
         d = self.data
         d.qpos[self.bq:self.bq + 3] = [ball_xy[0], ball_xy[1],
-                                       m_["Z_PIV"] + PLATE_TOP + self.phys["ball_r"] + ball_h]
+                                       self.g["Z_PIV"] + PLATE_TOP + self.phys["ball_r"] + ball_h]
         d.qvel[self.bv:self.bv + 3] = ball_vel
         self.setpoint[:] = 0
         d.ctrl[:] = 0

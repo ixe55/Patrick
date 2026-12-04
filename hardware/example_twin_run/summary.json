@@ -1,0 +1,23 @@
+{
+ "baseline": {
+  "label": "sim policy (before fine-tuning)",
+  "passes": 2.75,
+  "passes_std": 2.321098877687032,
+  "falls": 8,
+  "episodes": 20
+ },
+ "final": {
+  "label": "fine-tuned (final)",
+  "passes": 17.5,
+  "passes_std": 6.599242380758567,
+  "falls": 0,
+  "episodes": 20
+ },
+ "chosen": {
+  "label": "fine-tuned (final)",
+  "passes": 17.5,
+  "passes_std": 6.599242380758567,
+  "falls": 0,
+  "episodes": 20
+ }
+}
