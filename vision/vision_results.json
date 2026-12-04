@@ -1,0 +1,74 @@
+[
+ {
+  "ball": "orange",
+  "closed_loop": false,
+  "frames": 600,
+  "detected": 600,
+  "err_mean_mm": 1.29,
+  "err_p95_mm": 2.44,
+  "err_max_mm": 2.81,
+  "ms_per_frame": 1.34,
+  "passes": 18,
+  "fell": false,
+  "tracker_stats": {
+   "plate_ok": 600,
+   "plate_fail": 0,
+   "ball_ok": 600,
+   "ball_fail": 0
+  }
+ },
+ {
+  "ball": "white",
+  "closed_loop": false,
+  "frames": 600,
+  "detected": 590,
+  "err_mean_mm": 3.13,
+  "err_p95_mm": 6.24,
+  "err_max_mm": 44.85,
+  "ms_per_frame": 1.39,
+  "passes": 18,
+  "fell": false,
+  "tracker_stats": {
+   "plate_ok": 600,
+   "plate_fail": 0,
+   "ball_ok": 590,
+   "ball_fail": 10
+  }
+ },
+ {
+  "ball": "orange",
+  "closed_loop": true,
+  "frames": 600,
+  "detected": 600,
+  "err_mean_mm": 0.9,
+  "err_p95_mm": 1.52,
+  "err_max_mm": 2.4,
+  "ms_per_frame": 1.3,
+  "passes": 21,
+  "fell": false,
+  "tracker_stats": {
+   "plate_ok": 600,
+   "plate_fail": 0,
+   "ball_ok": 600,
+   "ball_fail": 0
+  }
+ },
+ {
+  "ball": "white",
+  "closed_loop": true,
+  "frames": 600,
+  "detected": 600,
+  "err_mean_mm": 1.59,
+  "err_p95_mm": 2.02,
+  "err_max_mm": 3.8,
+  "ms_per_frame": 1.19,
+  "passes": 15,
+  "fell": false,
+  "tracker_stats": {
+   "plate_ok": 600,
+   "plate_fail": 0,
+   "ball_ok": 600,
+   "ball_fail": 0
+  }
+ }
+]

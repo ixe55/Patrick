@@ -6,7 +6,8 @@ Validate the vision pipeline on MuJoCo-rendered overhead frames (true ball posit
 """
 import os, sys, time, json
 os.environ.setdefault("MUJOCO_GL", "egl")
-sys.path.insert(0, "../patrick_sim")
+for _p in ("../sim/Mujoco sim", "../patrick_sim"):
+    if os.path.isdir(_p): sys.path.insert(0, _p)
 import numpy as np, cv2, mujoco, imageio
 from stable_baselines3 import PPO
 from pass_env import PatrickPassEnv
@@ -15,7 +16,8 @@ from observer import Observer
 
 W, H = 768, 432
 rng = np.random.default_rng(0)
-model = PPO.load("../patrick_sim/runs/ppo_pass/model", device="cpu")
+model = PPO.load(next(p for p in ("../hardware/policy/model.zip", "../patrick_sim/runs/ppo_pass/model.zip")
+                      if os.path.exists(p)), device="cpu")
 
 
 class Cam:

@@ -1,0 +1,1411 @@
+{
+ "baseline": {
+  "label": "sim policy (before fine-tuning)",
+  "passes": 2.75,
+  "passes_std": 2.321098877687032,
+  "falls": 8,
+  "episodes": 20
+ },
+ "history": [
+  {
+   "rollout": 1,
+   "steps": 1024,
+   "minutes": 0.34,
+   "episodes": 5,
+   "passes": 0.8,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 2,
+   "steps": 2048,
+   "minutes": 0.68,
+   "episodes": 11,
+   "passes": 0.6363636363636364,
+   "fall_rate": 0.7272727272727273
+  },
+  {
+   "rollout": 3,
+   "steps": 3072,
+   "minutes": 1.02,
+   "episodes": 19,
+   "passes": 0.5263157894736842,
+   "fall_rate": 0.7368421052631579
+  },
+  {
+   "rollout": 4,
+   "steps": 4096,
+   "minutes": 1.37,
+   "episodes": 23,
+   "passes": 0.5,
+   "fall_rate": 0.8
+  },
+  {
+   "rollout": 5,
+   "steps": 5120,
+   "minutes": 1.71,
+   "episodes": 27,
+   "passes": 0.5,
+   "fall_rate": 0.75
+  },
+  {
+   "rollout": 6,
+   "steps": 6144,
+   "minutes": 2.05,
+   "episodes": 33,
+   "passes": 0.45,
+   "fall_rate": 0.75
+  },
+  {
+   "rollout": 7,
+   "steps": 7168,
+   "minutes": 2.39,
+   "episodes": 38,
+   "passes": 0.55,
+   "fall_rate": 0.75
+  },
+  {
+   "rollout": 8,
+   "steps": 8192,
+   "minutes": 2.73,
+   "episodes": 43,
+   "passes": 0.6,
+   "fall_rate": 0.75
+  },
+  {
+   "rollout": 9,
+   "steps": 9216,
+   "minutes": 3.07,
+   "episodes": 48,
+   "passes": 0.7,
+   "fall_rate": 0.8
+  },
+  {
+   "rollout": 10,
+   "steps": 10240,
+   "minutes": 3.41,
+   "episodes": 53,
+   "passes": 0.8,
+   "fall_rate": 0.7
+  },
+  {
+   "rollout": 11,
+   "steps": 11264,
+   "minutes": 3.75,
+   "episodes": 57,
+   "passes": 0.9,
+   "fall_rate": 0.7
+  },
+  {
+   "rollout": 12,
+   "steps": 12288,
+   "minutes": 4.1,
+   "episodes": 61,
+   "passes": 1.15,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 13,
+   "steps": 13312,
+   "minutes": 4.44,
+   "episodes": 66,
+   "passes": 1.35,
+   "fall_rate": 0.7
+  },
+  {
+   "rollout": 14,
+   "steps": 14336,
+   "minutes": 4.78,
+   "episodes": 70,
+   "passes": 1.2,
+   "fall_rate": 0.7
+  },
+  {
+   "rollout": 15,
+   "steps": 15360,
+   "minutes": 5.12,
+   "episodes": 73,
+   "passes": 1.25,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 16,
+   "steps": 16384,
+   "minutes": 5.46,
+   "episodes": 75,
+   "passes": 1.15,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 17,
+   "steps": 17408,
+   "minutes": 5.8,
+   "episodes": 79,
+   "passes": 0.95,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 18,
+   "steps": 18432,
+   "minutes": 6.14,
+   "episodes": 85,
+   "passes": 0.5,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 19,
+   "steps": 19456,
+   "minutes": 6.49,
+   "episodes": 91,
+   "passes": 0.7,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 20,
+   "steps": 20480,
+   "minutes": 6.83,
+   "episodes": 93,
+   "passes": 0.85,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 21,
+   "steps": 21504,
+   "minutes": 7.17,
+   "episodes": 98,
+   "passes": 1.0,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 22,
+   "steps": 22528,
+   "minutes": 7.51,
+   "episodes": 101,
+   "passes": 0.9,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 23,
+   "steps": 23552,
+   "minutes": 7.85,
+   "episodes": 105,
+   "passes": 0.9,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 24,
+   "steps": 24576,
+   "minutes": 8.19,
+   "episodes": 109,
+   "passes": 0.9,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 25,
+   "steps": 25600,
+   "minutes": 8.53,
+   "episodes": 112,
+   "passes": 0.65,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 26,
+   "steps": 26624,
+   "minutes": 8.87,
+   "episodes": 116,
+   "passes": 0.7,
+   "fall_rate": 0.65
+  },
+  {
+   "rollout": 27,
+   "steps": 27648,
+   "minutes": 9.22,
+   "episodes": 119,
+   "passes": 1.0,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 28,
+   "steps": 28672,
+   "minutes": 9.56,
+   "episodes": 123,
+   "passes": 1.15,
+   "fall_rate": 0.7
+  },
+  {
+   "rollout": 29,
+   "steps": 29696,
+   "minutes": 9.9,
+   "episodes": 125,
+   "passes": 1.35,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 30,
+   "steps": 30720,
+   "minutes": 10.24,
+   "episodes": 129,
+   "passes": 1.6,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 31,
+   "steps": 31744,
+   "minutes": 10.58,
+   "episodes": 132,
+   "passes": 1.75,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 32,
+   "steps": 32768,
+   "minutes": 10.92,
+   "episodes": 135,
+   "passes": 2.05,
+   "fall_rate": 0.5
+  },
+  {
+   "rollout": 33,
+   "steps": 33792,
+   "minutes": 11.26,
+   "episodes": 140,
+   "passes": 2.1,
+   "fall_rate": 0.6
+  },
+  {
+   "rollout": 34,
+   "steps": 34816,
+   "minutes": 11.61,
+   "episodes": 143,
+   "passes": 2.05,
+   "fall_rate": 0.5
+  },
+  {
+   "rollout": 35,
+   "steps": 35840,
+   "minutes": 11.95,
+   "episodes": 145,
+   "passes": 1.95,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 36,
+   "steps": 36864,
+   "minutes": 12.29,
+   "episodes": 148,
+   "passes": 2.2,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 37,
+   "steps": 37888,
+   "minutes": 12.63,
+   "episodes": 150,
+   "passes": 2.4,
+   "fall_rate": 0.5
+  },
+  {
+   "rollout": 38,
+   "steps": 38912,
+   "minutes": 12.97,
+   "episodes": 153,
+   "passes": 2.7,
+   "fall_rate": 0.5
+  },
+  {
+   "rollout": 39,
+   "steps": 39936,
+   "minutes": 13.31,
+   "episodes": 156,
+   "passes": 2.25,
+   "fall_rate": 0.55
+  },
+  {
+   "rollout": 40,
+   "steps": 40960,
+   "minutes": 13.65,
+   "episodes": 158,
+   "passes": 2.35,
+   "fall_rate": 0.45
+  },
+  {
+   "rollout": 41,
+   "steps": 41984,
+   "minutes": 13.99,
+   "episodes": 160,
+   "passes": 2.7,
+   "fall_rate": 0.35
+  },
+  {
+   "rollout": 42,
+   "steps": 43008,
+   "minutes": 14.34,
+   "episodes": 164,
+   "passes": 2.95,
+   "fall_rate": 0.4
+  },
+  {
+   "rollout": 43,
+   "steps": 44032,
+   "minutes": 14.68,
+   "episodes": 166,
+   "passes": 3.3,
+   "fall_rate": 0.35
+  },
+  {
+   "rollout": 44,
+   "steps": 45056,
+   "minutes": 15.02,
+   "episodes": 169,
+   "passes": 3.25,
+   "fall_rate": 0.3
+  },
+  {
+   "rollout": 45,
+   "steps": 46080,
+   "minutes": 15.36,
+   "episodes": 171,
+   "passes": 3.2,
+   "fall_rate": 0.3
+  },
+  {
+   "rollout": 46,
+   "steps": 47104,
+   "minutes": 15.7,
+   "episodes": 173,
+   "passes": 3.95,
+   "fall_rate": 0.25
+  },
+  {
+   "rollout": 47,
+   "steps": 48128,
+   "minutes": 16.04,
+   "episodes": 175,
+   "passes": 4.35,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 48,
+   "steps": 49152,
+   "minutes": 16.38,
+   "episodes": 178,
+   "passes": 4.55,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 49,
+   "steps": 50176,
+   "minutes": 16.73,
+   "episodes": 180,
+   "passes": 4.65,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 50,
+   "steps": 51200,
+   "minutes": 17.07,
+   "episodes": 183,
+   "passes": 5.1,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 51,
+   "steps": 52224,
+   "minutes": 17.41,
+   "episodes": 185,
+   "passes": 5.35,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 52,
+   "steps": 53248,
+   "minutes": 17.75,
+   "episodes": 187,
+   "passes": 5.4,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 53,
+   "steps": 54272,
+   "minutes": 18.09,
+   "episodes": 191,
+   "passes": 5.7,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 54,
+   "steps": 55296,
+   "minutes": 18.43,
+   "episodes": 193,
+   "passes": 5.65,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 55,
+   "steps": 56320,
+   "minutes": 18.77,
+   "episodes": 196,
+   "passes": 5.6,
+   "fall_rate": 0.25
+  },
+  {
+   "rollout": 56,
+   "steps": 57344,
+   "minutes": 19.11,
+   "episodes": 198,
+   "passes": 5.9,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 57,
+   "steps": 58368,
+   "minutes": 19.46,
+   "episodes": 200,
+   "passes": 6.1,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 58,
+   "steps": 59392,
+   "minutes": 19.8,
+   "episodes": 202,
+   "passes": 6.9,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 59,
+   "steps": 60416,
+   "minutes": 20.14,
+   "episodes": 205,
+   "passes": 7.1,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 60,
+   "steps": 61440,
+   "minutes": 20.48,
+   "episodes": 207,
+   "passes": 7.2,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 61,
+   "steps": 62464,
+   "minutes": 20.82,
+   "episodes": 209,
+   "passes": 7.6,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 62,
+   "steps": 63488,
+   "minutes": 21.16,
+   "episodes": 212,
+   "passes": 7.8,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 63,
+   "steps": 64512,
+   "minutes": 21.5,
+   "episodes": 214,
+   "passes": 7.2,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 64,
+   "steps": 65536,
+   "minutes": 21.85,
+   "episodes": 217,
+   "passes": 7.5,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 65,
+   "steps": 66560,
+   "minutes": 22.19,
+   "episodes": 219,
+   "passes": 7.45,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 66,
+   "steps": 67584,
+   "minutes": 22.53,
+   "episodes": 221,
+   "passes": 7.35,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 67,
+   "steps": 68608,
+   "minutes": 22.87,
+   "episodes": 223,
+   "passes": 7.0,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 68,
+   "steps": 69632,
+   "minutes": 23.21,
+   "episodes": 225,
+   "passes": 7.55,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 69,
+   "steps": 70656,
+   "minutes": 23.55,
+   "episodes": 227,
+   "passes": 8.2,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 70,
+   "steps": 71680,
+   "minutes": 23.89,
+   "episodes": 230,
+   "passes": 8.1,
+   "fall_rate": 0.2
+  },
+  {
+   "rollout": 71,
+   "steps": 72704,
+   "minutes": 24.23,
+   "episodes": 232,
+   "passes": 8.3,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 72,
+   "steps": 73728,
+   "minutes": 24.58,
+   "episodes": 234,
+   "passes": 8.45,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 73,
+   "steps": 74752,
+   "minutes": 24.92,
+   "episodes": 236,
+   "passes": 8.45,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 74,
+   "steps": 75776,
+   "minutes": 25.26,
+   "episodes": 238,
+   "passes": 8.7,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 75,
+   "steps": 76800,
+   "minutes": 25.6,
+   "episodes": 240,
+   "passes": 9.15,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 76,
+   "steps": 77824,
+   "minutes": 25.94,
+   "episodes": 242,
+   "passes": 9.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 77,
+   "steps": 78848,
+   "minutes": 26.28,
+   "episodes": 244,
+   "passes": 9.6,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 78,
+   "steps": 79872,
+   "minutes": 26.62,
+   "episodes": 246,
+   "passes": 9.45,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 79,
+   "steps": 80896,
+   "minutes": 26.97,
+   "episodes": 248,
+   "passes": 8.8,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 80,
+   "steps": 81920,
+   "minutes": 27.31,
+   "episodes": 251,
+   "passes": 8.85,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 81,
+   "steps": 82944,
+   "minutes": 27.65,
+   "episodes": 253,
+   "passes": 9.0,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 82,
+   "steps": 83968,
+   "minutes": 27.99,
+   "episodes": 255,
+   "passes": 9.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 83,
+   "steps": 84992,
+   "minutes": 28.33,
+   "episodes": 257,
+   "passes": 10.1,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 84,
+   "steps": 86016,
+   "minutes": 28.67,
+   "episodes": 259,
+   "passes": 10.45,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 85,
+   "steps": 87040,
+   "minutes": 29.01,
+   "episodes": 261,
+   "passes": 10.35,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 86,
+   "steps": 88064,
+   "minutes": 29.35,
+   "episodes": 264,
+   "passes": 9.85,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 87,
+   "steps": 89088,
+   "minutes": 29.7,
+   "episodes": 266,
+   "passes": 10.1,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 88,
+   "steps": 90112,
+   "minutes": 30.04,
+   "episodes": 268,
+   "passes": 10.45,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 89,
+   "steps": 91136,
+   "minutes": 30.38,
+   "episodes": 270,
+   "passes": 10.55,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 90,
+   "steps": 92160,
+   "minutes": 30.72,
+   "episodes": 272,
+   "passes": 11.35,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 91,
+   "steps": 93184,
+   "minutes": 31.06,
+   "episodes": 274,
+   "passes": 11.6,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 92,
+   "steps": 94208,
+   "minutes": 31.4,
+   "episodes": 276,
+   "passes": 11.3,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 93,
+   "steps": 95232,
+   "minutes": 31.74,
+   "episodes": 278,
+   "passes": 11.2,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 94,
+   "steps": 96256,
+   "minutes": 32.09,
+   "episodes": 280,
+   "passes": 10.8,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 95,
+   "steps": 97280,
+   "minutes": 32.43,
+   "episodes": 283,
+   "passes": 10.35,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 96,
+   "steps": 98304,
+   "minutes": 32.77,
+   "episodes": 285,
+   "passes": 10.95,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 97,
+   "steps": 99328,
+   "minutes": 33.11,
+   "episodes": 287,
+   "passes": 10.9,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 98,
+   "steps": 100352,
+   "minutes": 33.45,
+   "episodes": 289,
+   "passes": 11.45,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 99,
+   "steps": 101376,
+   "minutes": 33.79,
+   "episodes": 291,
+   "passes": 11.3,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 100,
+   "steps": 102400,
+   "minutes": 34.13,
+   "episodes": 293,
+   "passes": 11.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 101,
+   "steps": 103424,
+   "minutes": 34.47,
+   "episodes": 295,
+   "passes": 11.35,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 102,
+   "steps": 104448,
+   "minutes": 34.82,
+   "episodes": 297,
+   "passes": 11.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 103,
+   "steps": 105472,
+   "minutes": 35.16,
+   "episodes": 299,
+   "passes": 11.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 104,
+   "steps": 106496,
+   "minutes": 35.5,
+   "episodes": 301,
+   "passes": 11.8,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 105,
+   "steps": 107520,
+   "minutes": 35.84,
+   "episodes": 303,
+   "passes": 12.15,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 106,
+   "steps": 108544,
+   "minutes": 36.18,
+   "episodes": 305,
+   "passes": 11.95,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 107,
+   "steps": 109568,
+   "minutes": 36.52,
+   "episodes": 307,
+   "passes": 12.0,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 108,
+   "steps": 110592,
+   "minutes": 36.86,
+   "episodes": 309,
+   "passes": 12.05,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 109,
+   "steps": 111616,
+   "minutes": 37.21,
+   "episodes": 311,
+   "passes": 11.85,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 110,
+   "steps": 112640,
+   "minutes": 37.55,
+   "episodes": 313,
+   "passes": 11.55,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 111,
+   "steps": 113664,
+   "minutes": 37.89,
+   "episodes": 315,
+   "passes": 11.2,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 112,
+   "steps": 114688,
+   "minutes": 38.23,
+   "episodes": 317,
+   "passes": 11.5,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 113,
+   "steps": 115712,
+   "minutes": 38.57,
+   "episodes": 319,
+   "passes": 11.15,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 114,
+   "steps": 116736,
+   "minutes": 38.91,
+   "episodes": 321,
+   "passes": 10.7,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 115,
+   "steps": 117760,
+   "minutes": 39.25,
+   "episodes": 323,
+   "passes": 10.6,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 116,
+   "steps": 118784,
+   "minutes": 39.59,
+   "episodes": 325,
+   "passes": 10.55,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 117,
+   "steps": 119808,
+   "minutes": 39.94,
+   "episodes": 328,
+   "passes": 10.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 118,
+   "steps": 120832,
+   "minutes": 40.28,
+   "episodes": 330,
+   "passes": 10.4,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 119,
+   "steps": 121856,
+   "minutes": 40.62,
+   "episodes": 332,
+   "passes": 10.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 120,
+   "steps": 122880,
+   "minutes": 40.96,
+   "episodes": 334,
+   "passes": 10.6,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 121,
+   "steps": 123904,
+   "minutes": 41.3,
+   "episodes": 336,
+   "passes": 10.7,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 122,
+   "steps": 124928,
+   "minutes": 41.64,
+   "episodes": 339,
+   "passes": 10.3,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 123,
+   "steps": 125952,
+   "minutes": 41.98,
+   "episodes": 341,
+   "passes": 10.35,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 124,
+   "steps": 126976,
+   "minutes": 42.33,
+   "episodes": 343,
+   "passes": 10.85,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 125,
+   "steps": 128000,
+   "minutes": 42.67,
+   "episodes": 345,
+   "passes": 11.15,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 126,
+   "steps": 129024,
+   "minutes": 43.01,
+   "episodes": 347,
+   "passes": 10.8,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 127,
+   "steps": 130048,
+   "minutes": 43.35,
+   "episodes": 350,
+   "passes": 10.6,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 128,
+   "steps": 131072,
+   "minutes": 43.69,
+   "episodes": 352,
+   "passes": 10.75,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 129,
+   "steps": 132096,
+   "minutes": 44.03,
+   "episodes": 354,
+   "passes": 10.3,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 130,
+   "steps": 133120,
+   "minutes": 44.37,
+   "episodes": 356,
+   "passes": 10.55,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 131,
+   "steps": 134144,
+   "minutes": 44.71,
+   "episodes": 358,
+   "passes": 11.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 132,
+   "steps": 135168,
+   "minutes": 45.06,
+   "episodes": 360,
+   "passes": 11.3,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 133,
+   "steps": 136192,
+   "minutes": 45.4,
+   "episodes": 362,
+   "passes": 11.05,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 134,
+   "steps": 137216,
+   "minutes": 45.74,
+   "episodes": 365,
+   "passes": 9.85,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 135,
+   "steps": 138240,
+   "minutes": 46.08,
+   "episodes": 367,
+   "passes": 9.7,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 136,
+   "steps": 139264,
+   "minutes": 46.42,
+   "episodes": 370,
+   "passes": 9.75,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 137,
+   "steps": 140288,
+   "minutes": 46.76,
+   "episodes": 372,
+   "passes": 10.1,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 138,
+   "steps": 141312,
+   "minutes": 47.1,
+   "episodes": 374,
+   "passes": 10.15,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 139,
+   "steps": 142336,
+   "minutes": 47.45,
+   "episodes": 376,
+   "passes": 10.05,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 140,
+   "steps": 143360,
+   "minutes": 47.79,
+   "episodes": 378,
+   "passes": 9.8,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 141,
+   "steps": 144384,
+   "minutes": 48.13,
+   "episodes": 380,
+   "passes": 9.65,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 142,
+   "steps": 145408,
+   "minutes": 48.47,
+   "episodes": 382,
+   "passes": 9.5,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 143,
+   "steps": 146432,
+   "minutes": 48.81,
+   "episodes": 384,
+   "passes": 10.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 144,
+   "steps": 147456,
+   "minutes": 49.15,
+   "episodes": 386,
+   "passes": 10.2,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 145,
+   "steps": 148480,
+   "minutes": 49.49,
+   "episodes": 388,
+   "passes": 10.35,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 146,
+   "steps": 149504,
+   "minutes": 49.83,
+   "episodes": 390,
+   "passes": 11.05,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 147,
+   "steps": 150528,
+   "minutes": 50.18,
+   "episodes": 392,
+   "passes": 11.0,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 148,
+   "steps": 151552,
+   "minutes": 50.52,
+   "episodes": 394,
+   "passes": 10.95,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 149,
+   "steps": 152576,
+   "minutes": 50.86,
+   "episodes": 396,
+   "passes": 10.95,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 150,
+   "steps": 153600,
+   "minutes": 51.2,
+   "episodes": 398,
+   "passes": 10.8,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 151,
+   "steps": 154624,
+   "minutes": 51.54,
+   "episodes": 401,
+   "passes": 10.8,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 152,
+   "steps": 155648,
+   "minutes": 51.88,
+   "episodes": 403,
+   "passes": 11.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 153,
+   "steps": 156672,
+   "minutes": 52.22,
+   "episodes": 406,
+   "passes": 10.55,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 154,
+   "steps": 157696,
+   "minutes": 52.57,
+   "episodes": 409,
+   "passes": 9.95,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 155,
+   "steps": 158720,
+   "minutes": 52.91,
+   "episodes": 411,
+   "passes": 9.35,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 156,
+   "steps": 159744,
+   "minutes": 53.25,
+   "episodes": 413,
+   "passes": 9.35,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 157,
+   "steps": 160768,
+   "minutes": 53.59,
+   "episodes": 415,
+   "passes": 9.2,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 158,
+   "steps": 161792,
+   "minutes": 53.93,
+   "episodes": 417,
+   "passes": 9.45,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 159,
+   "steps": 162816,
+   "minutes": 54.27,
+   "episodes": 419,
+   "passes": 9.65,
+   "fall_rate": 0.15
+  },
+  {
+   "rollout": 160,
+   "steps": 163840,
+   "minutes": 54.61,
+   "episodes": 421,
+   "passes": 10.05,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 161,
+   "steps": 164864,
+   "minutes": 54.95,
+   "episodes": 423,
+   "passes": 10.1,
+   "fall_rate": 0.1
+  },
+  {
+   "rollout": 162,
+   "steps": 165888,
+   "minutes": 55.3,
+   "episodes": 425,
+   "passes": 10.6,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 163,
+   "steps": 166912,
+   "minutes": 55.64,
+   "episodes": 428,
+   "passes": 10.8,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 164,
+   "steps": 167936,
+   "minutes": 55.98,
+   "episodes": 430,
+   "passes": 11.3,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 165,
+   "steps": 168960,
+   "minutes": 56.32,
+   "episodes": 432,
+   "passes": 11.05,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 166,
+   "steps": 169984,
+   "minutes": 56.66,
+   "episodes": 434,
+   "passes": 10.95,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 167,
+   "steps": 171008,
+   "minutes": 57.0,
+   "episodes": 436,
+   "passes": 10.95,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 168,
+   "steps": 172032,
+   "minutes": 57.34,
+   "episodes": 438,
+   "passes": 10.55,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 169,
+   "steps": 173056,
+   "minutes": 57.69,
+   "episodes": 440,
+   "passes": 10.85,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 170,
+   "steps": 174080,
+   "minutes": 58.03,
+   "episodes": 442,
+   "passes": 11.25,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 171,
+   "steps": 175104,
+   "minutes": 58.37,
+   "episodes": 444,
+   "passes": 10.65,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 172,
+   "steps": 176128,
+   "minutes": 58.71,
+   "episodes": 446,
+   "passes": 10.5,
+   "fall_rate": 0.05
+  },
+  {
+   "rollout": 173,
+   "steps": 177152,
+   "minutes": 59.05,
+   "episodes": 448,
+   "passes": 11.25,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 174,
+   "steps": 178176,
+   "minutes": 59.39,
+   "episodes": 450,
+   "passes": 11.2,
+   "fall_rate": 0.0
+  },
+  {
+   "rollout": 175,
+   "steps": 179200,
+   "minutes": 59.73,
+   "episodes": 452,
+   "passes": 11.95,
+   "fall_rate": 0.0
+  }
+ ]
+}
